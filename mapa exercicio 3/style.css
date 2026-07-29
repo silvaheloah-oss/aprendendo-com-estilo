@@ -1,0 +1,22 @@
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    text-align: center;
+    margin: 30px;
+}
+
+h1{
+    color: #0066cc;
+}
+
+iframe{
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+p{
+    margin-top: 20px;
+    font-size: 18px;
+    color: #333;
+}
